@@ -12,11 +12,87 @@
 <article>
 <div>
   <form id="myform" action="">
-    <!-- TODO TODO TODO -->
 
-    <!-- List of Countries -->
-    <select id="loc" name="country1">
-    </select>
+    <fieldset>
+      <legend>Personal Information</legend>
+
+      <label for="title">Title</label>
+      <select id="title" name="title">
+        <option value="">--</option>
+        <option value="mr">Mr.</option>
+        <option value="mrs">Mrs.</option>
+        <option value="ms">Ms.</option>
+        <option value="dr">Dr.</option>
+      </select>
+
+      <label for="firstname">First name</label>
+      <input type="text" id="firstname" name="firstname" placeholder="Your first name here" autocomplete="given-name" required>
+
+      <label for="lastname">Last name</label>
+      <input type="text" id="lastname" name="lastname" placeholder="Your last name here" autocomplete="family-name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="youremail@server.com" autocomplete="email" required>
+    </fieldset>
+
+    <fieldset>
+      <legend>Address</legend>
+
+      <label for="street">Street</label>
+      <input type="text" id="street" name="street" placeholder="Street, number, apartment" autocomplete="street-address" required>
+
+      <label for="city">City</label>
+      <input type="text" id="city" name="city" placeholder="City" autocomplete="address-level2" required>
+
+      <label for="state">State/Region</label>
+      <input type="text" id="state" name="state" placeholder="State" autocomplete="address-level1">
+
+      <label for="postcode">Postal code</label>
+      <input type="text" id="postcode" name="postcode" placeholder="Postcode" pattern="\d{4}-\d{3}" title="Format: DDDD-DDD (e.g. 4900-348)" autocomplete="postal-code" required>
+
+      <label for="loc">Country</label>
+      <select id="loc" name="country" autocomplete="country" required>
+        <option value="">Select a country</option>
+      </select>
+    </fieldset>
+
+    <fieldset>
+      <legend>Payment details</legend>
+
+      <fieldset>
+        <legend>Credit Card</legend>
+
+        <input type="radio" id="amex" name="cardtype" value="amex" required>
+        <label for="amex">American Express</label>
+
+        <input type="radio" id="mastercard" name="cardtype" value="mastercard">
+        <label for="mastercard">Mastercard</label>
+
+        <input type="radio" id="visa" name="cardtype" value="visa">
+        <label for="visa">Visa</label>
+
+        <input type="radio" id="sas" name="cardtype" value="sas">
+        <label for="sas">SAS Card</label>
+      </fieldset>
+
+      <label for="cardnumber">Card number</label>
+      <input type="text" id="cardnumber" name="cardnumber" placeholder="Card number" inputmode="numeric" pattern="\d{13,19}" title="13 to 19 digits" autocomplete="cc-number" required>
+
+      <label for="expiry">Expiry date</label>
+      <input type="month" id="expiry" name="expiry" placeholder="MM/YYYY" autocomplete="cc-exp" required>
+
+      <label for="cvv">CVV</label>
+      <input type="text" id="cvv" name="cvv" placeholder="XXX" inputmode="numeric" pattern="\d{3,4}" title="3 or 4 digits" autocomplete="cc-csc" required>
+
+      <fieldset>
+        <legend>Terms and Conditions</legend>
+
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">I agree to the terms and conditions</label>
+
+        <input type="submit" value="Submit my details">
+      </fieldset>
+    </fieldset>
 
   </form>
 </div>

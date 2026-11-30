@@ -6,7 +6,7 @@ fetch("loc.json")
     data.forEach(country => {
       let option = document.createElement("option");
       option.text = country.name;
-      option.value = country.iso_code;
+      option.value = country["alpha-2"];
       countryList.add(option);
     });
   })
