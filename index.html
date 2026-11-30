@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Responsive Form</title>
+    <link rel="stylesheet" href="styles.css">
     <script type="text/javascript" src="loadloc.js" defer></script>
 </head>
 <body>
@@ -62,17 +63,25 @@
       <fieldset>
         <legend>Credit Card</legend>
 
-        <input type="radio" id="amex" name="cardtype" value="amex" required>
-        <label for="amex">American Express</label>
+        <div class="option">
+          <input type="radio" id="amex" name="cardtype" value="amex" required>
+          <label for="amex">American Express</label>
+        </div>
 
-        <input type="radio" id="mastercard" name="cardtype" value="mastercard">
-        <label for="mastercard">Mastercard</label>
+        <div class="option">
+          <input type="radio" id="mastercard" name="cardtype" value="mastercard">
+          <label for="mastercard">Mastercard</label>
+        </div>
 
-        <input type="radio" id="visa" name="cardtype" value="visa">
-        <label for="visa">Visa</label>
+        <div class="option">
+          <input type="radio" id="visa" name="cardtype" value="visa">
+          <label for="visa">Visa</label>
+        </div>
 
-        <input type="radio" id="sas" name="cardtype" value="sas">
-        <label for="sas">SAS Card</label>
+        <div class="option">
+          <input type="radio" id="sas" name="cardtype" value="sas">
+          <label for="sas">SAS Card</label>
+        </div>
       </fieldset>
 
       <label for="cardnumber">Card number</label>
@@ -87,8 +96,10 @@
       <fieldset>
         <legend>Terms and Conditions</legend>
 
-        <input type="checkbox" id="terms" name="terms" required>
-        <label for="terms">I agree to the terms and conditions</label>
+        <div class="option">
+          <input type="checkbox" id="terms" name="terms" required>
+          <label for="terms">I agree to the terms and conditions</label>
+        </div>
 
         <input type="submit" value="Submit my details">
       </fieldset>
