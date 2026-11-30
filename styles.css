@@ -148,6 +148,60 @@ select:user-invalid {
     background-color: #fff5f5;
 }
 
+/* Classes set by validation.js */
+input.valid,
+select.valid {
+    border-color: var(--valid);
+    background-color: #fff;
+}
+
+input.invalid,
+select.invalid {
+    border-color: var(--invalid);
+    background-color: #fff5f5;
+}
+
+input[type="radio"].invalid,
+input[type="checkbox"].invalid {
+    outline: 2px solid var(--invalid);
+    outline-offset: 1px;
+}
+
+/* Inline error messages */
+.error-message {
+    display: block;
+    margin: 0.3em 0 0 1.2em;
+    font-size: 0.85em;
+    color: var(--invalid);
+}
+
+.error-message:empty {
+    display: none;
+}
+
+fieldset + .error-message,
+.option + .error-message {
+    margin-left: 0;
+    margin-top: -0.6em;
+    margin-bottom: 0.6em;
+}
+
+.option + .error-message {
+    margin-top: 0.2em;
+}
+
+/* Message shown when the form is valid */
+.success-message {
+    margin-top: 0.8em;
+    text-align: center;
+    font-weight: bold;
+    color: var(--valid);
+}
+
+.success-message:empty {
+    display: none;
+}
+
 /* Radio buttons and checkbox */
 .option {
     display: flex;
@@ -226,5 +280,9 @@ input[type="submit"]:focus {
     button[type="submit"],
     input[type="submit"] {
         font-size: 1.1em;
+    }
+
+    .error-message {
+        margin-left: 0;
     }
 }
